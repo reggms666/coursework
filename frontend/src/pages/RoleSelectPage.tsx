@@ -1,8 +1,8 @@
 import { useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { Button, Input } from 'ui-library'
-import { Layout } from '../components/Layout'
 import { useQuiz } from '../context/QuizContext'
+import { Layout } from '../components/Layout'
 
 export const RoleSelectPage = () => {
   const navigate = useNavigate()
@@ -50,9 +50,9 @@ export const RoleSelectPage = () => {
             <div onKeyDown={(e) => handleKeyDown(e, handleUserLogin)}>
               <Input label="Ваше имя" value={name} onChange={(e) => setName(e.target.value)} placeholder="Например: Иван" />
             </div>
-            <div style={{ display: 'flex', gap: '10px', marginTop: '10px' }}>
-              <Button onClick={handleUserLogin}>Войти</Button>
-              <Button variant="secondary" onClick={() => setMode('select')}>Назад</Button>
+            <div style={{ display: 'flex', gap: '10px', marginTop: '20px' }}>
+              <Button onClick={handleUserLogin} style={{ flex: 1 }}>Войти</Button>
+              <Button variant="secondary" onClick={() => setMode('select')} style={{ flex: 1 }}>Назад</Button>
             </div>
           </div>
         )}
@@ -63,11 +63,12 @@ export const RoleSelectPage = () => {
             <div onKeyDown={(e) => handleKeyDown(e, handleAdminLogin)}>
               <Input label="Пароль" value={password} onChange={(e) => setPassword(e.target.value)} placeholder="Введите пароль" />
             </div>
-            <div style={{ display: 'flex', gap: '10px', marginTop: '10px' }}>
-              <Button onClick={handleAdminLogin}>Войти</Button>
-              <Button variant="secondary" onClick={() => setMode('select')}>Назад</Button>
+            <div style={{ display: 'flex', gap: '10px', marginTop: '20px' }}>
+              {/* Добавили flex: 1, чтобы кнопки были одинаковой ширины и заняли весь ряд */}
+              <Button onClick={handleAdminLogin} style={{ flex: 1 }}>Войти</Button>
+              <Button variant="secondary" onClick={() => setMode('select')} style={{ flex: 1 }}>Назад</Button>
             </div>
-            <p style={{ fontSize: '12px', color: '#9ca3af', marginTop: '10px', textAlign: 'center' }}>Пароль: admin123</p>
+            <p style={{ fontSize: '12px', color: '#9ca3af', marginTop: '16px', textAlign: 'center' }}>Пароль: admin123</p>
           </div>
         )}
 
