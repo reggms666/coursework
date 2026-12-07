@@ -1,9 +1,10 @@
 import { useState } from 'react'
 import { useParams, useNavigate } from 'react-router-dom'
 import { Button, Input } from 'ui-library'
-import { Layout } from '../components/Layout'
 
+import { Layout } from '../components/Layout'
 import { useQuiz } from '../context/QuizContext'
+
 import type { Question, QuestionType, QuizMode } from '../types'
 
 export const AdminEditPage = () => {
@@ -147,7 +148,9 @@ export const AdminEditPage = () => {
         {qType === 'multiple-choice' ? (
           <div>
             {qOptions.map((_, i) => (
-              <Input key={i} label={`Вариант ${i + 1}`} value={qOptions[i]} onChange={(e) => { const o = [...qOptions]; o[i] = e.target.value; setQOptions(o) }} />
+              <Input key={i} label={`Вариант ${i + 1}`} value={qOptions[i]} onChange={(e) => { const o = [...qOptions]
+
+                o[i] = e.target.value; setQOptions(o) }} />
             ))}
             <Input label="Правильный ответ (должен совпадать с одним из вариантов)" value={qAnswer} onChange={(e) => setQAnswer(e.target.value)} />
           </div>

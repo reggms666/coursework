@@ -1,14 +1,14 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom'
 
 import { QuizProvider } from './context/QuizContext'
-import { LandingPage } from './pages/LandingPage'
-import { HowToPlayPage } from './pages/HowToPlayPage'
-import { RoleSelectPage } from './pages/RoleSelectPage'
-import { AdminHomePage } from './pages/AdminHomePage'
 import { AdminEditPage } from './pages/AdminEditPage'
+import { AdminHomePage } from './pages/AdminHomePage'
+import { HowToPlayPage } from './pages/HowToPlayPage'
+import { LandingPage } from './pages/LandingPage'
+import { RecordsPage } from './pages/RecordsPage'
+import { RoleSelectPage } from './pages/RoleSelectPage'
 import { UserHomePage } from './pages/UserHomePage'
 import { UserPlayPage } from './pages/UserPlayPage'
-import { RecordsPage } from './pages/RecordsPage'
 
 const App = () => (
   <QuizProvider>

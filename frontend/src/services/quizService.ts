@@ -9,13 +9,16 @@ export const quizService = {
   getQuizzes: (): Quiz[] => {
     try {
       const saved = localStorage.getItem(QUIZZES_KEY)
+
       if (!saved) return []
       
       const parsed = JSON.parse(saved)
+
       return Array.isArray(parsed) ? parsed : []
     } catch (error) {
       console.error('Ошибка чтения викторин из localStorage:', error)
       localStorage.removeItem(QUIZZES_KEY) // Очищаем битые данные
+
       return []
     }
   },
@@ -33,13 +36,16 @@ export const quizService = {
   getRecords: (): ScoreRecord[] => {
     try {
       const saved = localStorage.getItem(RECORDS_KEY)
+
       if (!saved) return []
       
       const parsed = JSON.parse(saved)
+
       return Array.isArray(parsed) ? parsed : []
     } catch (error) {
       console.error('Ошибка чтения рекордов из localStorage:', error)
       localStorage.removeItem(RECORDS_KEY)
+
       return []
     }
   },

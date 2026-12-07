@@ -1,5 +1,6 @@
 import { useNavigate } from 'react-router-dom'
 import { Scoreboard, Button } from 'ui-library'
+
 import { Layout } from '../components/Layout'
 import { useQuiz } from '../context/QuizContext'
 

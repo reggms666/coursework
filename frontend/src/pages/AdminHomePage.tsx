@@ -1,8 +1,8 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { Button, Modal } from 'ui-library'
-import { Layout } from '../components/Layout'
 
+import { Layout } from '../components/Layout'
 import { useQuiz } from '../context/QuizContext'
 
 export const AdminHomePage = () => {
@@ -20,7 +20,7 @@ export const AdminHomePage = () => {
       
       {quizzes.length === 0 ? (
         <div style={{ padding: '40px', background: '#1f2937', borderRadius: '12px', textAlign: 'center', color: '#9ca3af', border: '1px solid #374151' }}>
-          Викторин пока нет. Нажмите "Создать викторину", чтобы добавить первую.
+          Викторин пока нет. Нажмите &quot;Создать викторину&quot;, чтобы добавить первую.
         </div>
       ) : (
         <div style={{ display: 'grid', gap: '16px' }}>

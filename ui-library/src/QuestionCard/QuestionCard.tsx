@@ -54,7 +54,7 @@ export const QuestionCard = ({ question, onAnswer }: QuestionCardProps) => {
             type="text"
             value={freeText}
             onChange={(e) => setFreeText(e.target.value)}
-            onKeyDown={handleKeyDown}  // <--- Добавлен onKeyDown
+            onKeyDown={handleKeyDown}
             disabled={status !== 'idle'}
             placeholder="Введите ваш ответ..."
           />

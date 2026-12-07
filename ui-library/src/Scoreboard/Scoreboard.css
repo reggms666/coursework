@@ -32,7 +32,7 @@
 .scoreboard { 
   width: 100%; 
   border-collapse: collapse; 
-  background: #1f2937; /* Темный фон таблицы */
+  background: #1f2937;
   border-radius: 12px; 
   overflow: hidden; 
   border: 1px solid #374151;
@@ -42,12 +42,12 @@
 .scoreboard td { 
   padding: 16px; 
   text-align: left; 
-  border-bottom: 1px solid #374151; /* Темный разделитель */
+  border-bottom: 1px solid #374151;
   color: #d1d5db;
 }
 
 .scoreboard th { 
-  background: #111827; /* Еще более темный фон для шапки */
+  background: #111827;
   font-weight: bold; 
   color: #9ca3af; 
   text-transform: uppercase;
@@ -56,12 +56,12 @@
 }
 
 .scoreboard tr:hover { 
-  background: #374151; /* Подсветка строки при наведении */
+  background: #374151;
 }
 
 .score { 
   font-weight: bold; 
-  color: #818cf8; /* Фиолетовый акцент для счета */
+  color: #818cf8;
   font-size: 18px; 
 }
 

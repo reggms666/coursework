@@ -2,6 +2,7 @@
 import { useState } from 'react'
 import { useParams, useNavigate } from 'react-router-dom'
 import { Button, QuestionCard } from 'ui-library'
+
 import { Layout } from '../components/Layout'
 import { useQuiz } from '../context/QuizContext'
 
@@ -23,6 +24,7 @@ export const UserPlayPage = () => {
 
   const handleAnswer = (isCorrect: boolean) => {
     const newAnswers = [...answers]
+
     newAnswers[currentIdx] = isCorrect
     setAnswers(newAnswers)
   }
@@ -34,6 +36,7 @@ export const UserPlayPage = () => {
     for (let i = 0; i < quiz.questions.length; i++) {
       if (answers[i] === null) return i
     }
+
     return -1
   }
 
@@ -48,6 +51,7 @@ export const UserPlayPage = () => {
   const finishQuiz = () => {
     setFinished(true)
     const score = answers.filter(a => a === true).length
+
     addRecord({
       id: Date.now().toString(),
       player: playerName || 'Неизвестный',

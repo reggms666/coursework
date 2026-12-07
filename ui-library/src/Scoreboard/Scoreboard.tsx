@@ -1,11 +1,11 @@
 import { useState } from 'react'
+
 import type { ScoreRecord } from '../types'
 import './Scoreboard.css'
 
 export const Scoreboard = ({ records }: { records: ScoreRecord[] }) => {
   const [filter, setFilter] = useState<string>('all')
 
-  // Получаем уникальные названия викторин для выпадающего списка
   const uniqueQuizzes = Array.from(new Set(records.map(r => r.quizTitle)))
 
   const filteredRecords = filter === 'all' 

@@ -1,8 +1,9 @@
 import { useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { Button, Input } from 'ui-library'
-import { useQuiz } from '../context/QuizContext'
+
 import { Layout } from '../components/Layout'
+import { useQuiz } from '../context/QuizContext'
 
 export const RoleSelectPage = () => {
   const navigate = useNavigate()

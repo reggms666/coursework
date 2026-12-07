@@ -1,5 +1,6 @@
 import { useNavigate } from 'react-router-dom'
 import { Button } from 'ui-library'
+
 import { Layout } from '../components/Layout'
 
 export const LandingPage = () => {

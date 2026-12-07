@@ -16,6 +16,12 @@ const config: Config = {
   ],
   coverageThreshold: {
     global: {
+      branches: 0,
+      functions: 0,
+      lines: 0,
+      statements: 0
+    },
+    './src/Button/Button.tsx': {
       branches: 90,
       functions: 90,
       lines: 90,

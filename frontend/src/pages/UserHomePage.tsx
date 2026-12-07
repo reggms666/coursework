@@ -1,9 +1,11 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { Button } from 'ui-library'
-import { useQuiz } from '../context/QuizContext'
-import type { QuizMode } from '../types'
+
 import { Layout } from '../components/Layout'
+import { useQuiz } from '../context/QuizContext'
+
+import type { QuizMode } from '../types'
 
 const MODE_LABELS: Record<QuizMode, string> = {
   'multiple-choice': 'Выбор ответа',

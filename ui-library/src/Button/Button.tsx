@@ -22,7 +22,7 @@ export const Button = ({ children, onClick, variant = 'primary', disabled = fals
       width: 'fit-content',
       display: 'inline-block',
       whiteSpace: 'nowrap',
-      textDecoration: 'none' // Важно, если кнопку обернули в Link
+      textDecoration: 'none'
     }
     
     if (variant === 'danger') return { ...base, background: '#ef4444', color: 'white', ...style }
