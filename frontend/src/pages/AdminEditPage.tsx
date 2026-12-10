@@ -4,7 +4,6 @@ import { Button, Input } from 'ui-library'
 
 import { Layout } from '../components/Layout'
 import { useQuiz } from '../context/QuizContext'
-
 import type { Question, QuestionType, QuizMode } from '../types'
 
 export const AdminEditPage = () => {
@@ -102,7 +101,7 @@ export const AdminEditPage = () => {
     }
   }
 
-    const saveQuiz = () => {
+  const saveQuiz = () => {
     if (!title) return alert('Введите название')
  
     if (questions.length === 0) {
