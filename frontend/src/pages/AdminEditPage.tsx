@@ -103,7 +103,7 @@ export const AdminEditPage = () => {
 
   const saveQuiz = () => {
     if (!title) return alert('Введите название')
- 
+
     if (questions.length === 0) {
       return alert('Добавьте хотя бы один вопрос, чтобы сохранить викторину')
     }
